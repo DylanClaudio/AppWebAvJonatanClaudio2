@@ -4,5 +4,7 @@
 
 .vs
 bin
+obj
 Debug
 *.csproj.user
+/packages
