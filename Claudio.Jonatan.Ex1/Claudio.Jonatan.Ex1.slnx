@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BLL.ProdAlquiler/BLL.ProdAlquiler.csproj" />
+  <Project Path="DAL.ProdAlquiler/DAL.ProdAlquiler.csproj" />
+  <Project Path="EntityLayer.ProdAlquiler/EntityLayer.ProdAlquiler.csproj" />
+  <Project Path="WebApp.ProdAlquiler/WebApp.ProdAlquiler.csproj" />
+</Solution>
